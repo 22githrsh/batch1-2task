@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <%- include("partials/nav")%>
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>NAME</th>
+                    <th>COURSE</th>
+                    <th>AGE</th>
+                    <th>FEESPAID</th>
+                    <th>MARKS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <% students.forEach((student) => { %>
+                    <tr>
+                        <td><%= student.id %></td>
+                        <td><%= student.name %></td>
+                        <td><%= student.course %></td>
+                        <td><%= student.age %></td>
+                        <td><%= student.feesPaid %></td>
+                        <td><%= student.marks %></td>
+                    </tr>
+                <% }) %>
+            </tbody>
+        </table>
+    </div>
+      <%- include("partials/footer")%>
+</body>
+</html>
